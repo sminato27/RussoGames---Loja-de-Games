@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-30T13:31:23.172Z",
+  "lastUpdated": "2026-12-30T23:11:05.995Z",
   "products": {
     "1": {
-      "price": "3.65",
+      "price": "3.61",
       "originalPrice": "69.99"
     },
     "2": {
-      "price": "3.65",
+      "price": "3.61",
       "originalPrice": "59.99"
     },
     "3": {
-      "price": "2.86",
+      "price": "2.83",
       "originalPrice": "69.99"
     },
     "4": {
-      "price": "2.86",
+      "price": "2.83",
       "originalPrice": "49.99"
     },
     "5": {
-      "price": "3.65",
+      "price": "3.61",
       "originalPrice": "59.99"
     },
     "7": {
-      "price": "5.48",
+      "price": "5.42",
       "originalPrice": "69.99"
     },
     "10": {
-      "price": "2.86",
+      "price": "2.83",
       "originalPrice": "69.99"
     },
     "11": {
-      "price": "2.86",
+      "price": "2.83",
       "originalPrice": "49.99"
     }
   }
